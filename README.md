@@ -11,7 +11,7 @@ The goal is not just to learn scripting syntax but to understand how to solve pr
 ## Learning sources
 
 - TryHackMe
-- Automate the Boring Stuff by AI Sweigart
+- Automate the Boring Stuff by AL Sweigart
 - Python documentation
 - GNU Bash documentation
 - Independent practice and experimentation
@@ -57,7 +57,7 @@ The goal is not just to learn scripting syntax but to understand how to solve pr
 ## Progress
 
 This repository is updated as I complete exercises, test different approaches, resolve errors, and develop practical projects.
-s
+
 ## Author
 
 Chukwu PraiseGod
